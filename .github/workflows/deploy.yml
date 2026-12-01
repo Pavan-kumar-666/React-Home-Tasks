@@ -31,7 +31,7 @@ jobs:
         run: |
           mkdir -p _site
 
-          for directory in Task-*; do
+          for directory in Task-* task-*; do
             if [ -f "$directory/package.json" ]; then
               echo "Building $directory"
               cd "$directory"
