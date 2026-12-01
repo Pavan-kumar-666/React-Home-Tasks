@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>React Home Tasks</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 50px 20px;
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #20243a;
+}
+main { max-width: 850px; margin: auto; }
+h1 { margin-bottom: 8px; }
+.subtitle { color: #687087; margin-bottom: 30px; }
+.task {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 22px;
+    margin-bottom: 15px;
+    background: white;
+    border: 1px solid #e4e7ef;
+    border-radius: 12px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform .2s, box-shadow .2s;
+}
+.task:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px #20243a15;
+}
+.task span:first-child { color: #687087; font-size: 13px; }
+.task strong { font-size: 19px; }
+.arrow { color: #5265d8; font-size: 14px; }
+footer { margin-top: 35px; color: #8990a3; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+    <h1>React Home Tasks</h1>
+    <p class="subtitle">A collection of React practice projects and assignments.</p>
+            <a class="task" href="./Task-01-Dynamic-Greeting/">
+            <span>Task-01-Dynamic-Greeting</span>
+            <strong>Dynamic Greeting</strong>
+            <span class="arrow">View project →</span>
+        </a>
+    <footer>Built with React | Learning by building</footer>
+</main>
+</body>
+</html>
