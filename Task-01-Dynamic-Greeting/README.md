@@ -88,5 +88,5 @@ react_app_one/
 ## 👤 Author
 
 **Animela Pavan Kumar**  
-- LinkedIn: [Add your LinkedIn profile URL]  
-- GitHub: [Add your GitHub profile URL]
+- LinkedIn: [www.linkedin.com/in/pavankumaranimela]  
+- GitHub: [https://github.com/Pavan-kumar-666]
