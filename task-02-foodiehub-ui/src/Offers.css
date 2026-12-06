@@ -1,0 +1,81 @@
+.offers-section {
+  padding: 20px 0 70px;
+}
+
+.offer-banner {
+  background-color: #2b2019;
+  border-radius: 20px;
+  padding: 44px 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.offer-tag {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #ea6c3c;
+  margin-bottom: 10px;
+}
+
+.offer-title {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  line-height: 1.2;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.offer-desc {
+  font-size: 14px;
+  color: #cfc4bc;
+  margin-bottom: 20px;
+}
+
+.offer-code {
+  display: inline-block;
+  background-color: #3a2c23;
+  border: 1px solid #574337;
+  color: #f3e9e2;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.offer-badge {
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
+  background-color: #ea6c3c;
+  box-shadow: 0 0 0 10px rgba(234, 108, 60, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.offer-percent {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.offer-off {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+@media (max-width: 680px) {
+  .offer-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 36px 24px;
+  }
+}

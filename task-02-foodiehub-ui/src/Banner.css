@@ -1,0 +1,110 @@
+.banner {
+  background: linear-gradient(135deg, #fdf6f0 0%, #f9e6d8 100%);
+  padding: 64px 0;
+}
+
+.banner-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.banner-content {
+  flex: 1;
+}
+
+.banner-tag {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #ea6c3c;
+  margin-bottom: 14px;
+}
+
+.banner-title {
+  font-family: "Playfair Display", serif;
+  font-size: 48px;
+  line-height: 1.15;
+  color: #1f1b18;
+  margin-bottom: 18px;
+}
+
+.banner-desc {
+  font-size: 14px;
+  color: #7a7068;
+  line-height: 1.6;
+  max-width: 420px;
+  margin-bottom: 28px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 6px 6px 6px 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(31, 27, 24, 0.06);
+  max-width: 440px;
+}
+
+.search-icon {
+  font-size: 14px;
+  margin-right: 10px;
+  color: #9e948c;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  font-family: inherit;
+  color: #1f1b18;
+}
+
+.search-btn {
+  background-color: #ea6c3c;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background-color: #d85b2c;
+}
+
+.banner-image-wrap {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.banner-image {
+  width: 100%;
+  max-width: 430px;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 14px 30px rgba(31, 27, 24, 0.12);
+}
+
+@media (max-width: 850px) {
+  .banner-container {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .banner-title {
+    font-size: 36px;
+  }
+
+  .banner-image-wrap {
+    width: 100%;
+    justify-content: center;
+  }
+}
