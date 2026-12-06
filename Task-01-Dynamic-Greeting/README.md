@@ -36,13 +36,15 @@ A responsive React and CSS dashboard that reads the user's local system clock an
 ## 📂 Project Structure
 
 ```text
-react_app_one/
+Task-01-Dynamic-Greeting/
 ├── public/
-│   └── index.html        # Root HTML template
+│   ├── index.html        # Root HTML template
+│   └── Preview.png       # Dashboard UI screenshot
 ├── src/
 │   ├── index.css         # Global resets, layout, hover effects & responsive styles
 │   └── index.js          # ReactDOM root render, Date logic & dynamic style objects
 ├── package.json          # Project dependencies and scripts
+├── package-lock.json     # Dependency lockfile
 └── README.md             # Project documentation
 ```
 
@@ -58,8 +60,8 @@ react_app_one/
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone [https://github.com/Pavan-kumar-666/React-Home-Tasks.git](https://github.com/Pavan-kumar-666/React-Home-Tasks.git)
+   cd React-Home-Tasks/Task-01-Dynamic-Greeting
    ```
 
 2. **Install dependencies:**
@@ -88,5 +90,5 @@ react_app_one/
 ## 👤 Author
 
 **Animela Pavan Kumar**  
-- LinkedIn: [www.linkedin.com/in/pavankumaranimela]  
-- GitHub: [https://github.com/Pavan-kumar-666]
+- LinkedIn: [linkedin.com/in/pavankumaranimela](https://www.linkedin.com/in/pavankumaranimela)  
+- GitHub: [github.com/Pavan-kumar-666](https://github.com/Pavan-kumar-666)
