@@ -4,7 +4,7 @@ A clean, responsive **Static Food Delivery Website UI** built using **React Func
 
 🌐 **Live Demo:** [View Deployed App](https://pavan-kumar-666.github.io/React-Home-Tasks/task-02-foodiehub-ui/)
 
-![FullStack FoodieHub UI Preview](./public/Preview.png)
+![FullStack FoodieHub UI Preview](./public/preview.png)
 
 ---
 
