@@ -25,7 +25,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Build all React tasks
         run: |
@@ -39,7 +39,12 @@ jobs:
               PUBLIC_URL="/${GITHUB_REPOSITORY#*/}/$directory" npm run build
               cd ..
               mkdir -p "_site/$directory"
-              cp -a "$directory/build/." "_site/$directory/"
+
+              if [ -d "$directory/dist" ]; then
+                cp -a "$directory/dist/." "_site/$directory/"
+              else
+                cp -a "$directory/build/." "_site/$directory/"
+              fi
             fi
           done
 
